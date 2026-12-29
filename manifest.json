@@ -1,0 +1,1 @@
+{"name": "Cinema for Vishwajeet", "short_name": "Cinema", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#19040a", "theme_color": "#2b0810", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
